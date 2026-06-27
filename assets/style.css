@@ -3,7 +3,8 @@
    色盤: 深墨 #1A1209 | 桃紅 #E8547A | 金 #C9A84C | 翠綠 #4A9B6F | 靛藍 #2B4B7E
    ============================================= */
 
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;600&family=EB+Garamond&display=swap');
+/* Premium font stack — 毛筆標題 + 優雅襯線 + 現代無襯線 */
+@import url('https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+TC:wght@500;600;700;900&family=Noto+Sans+TC:wght@300;400;500;600&family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Cinzel:wght@600;700&display=swap');
 
 /* Reset */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -29,7 +30,12 @@ body {
   background: var(--ink);
   color: var(--cream);
   font-family: 'Noto Sans TC', sans-serif;
-  line-height: 1.6;
+  font-weight: 300;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "liga" 1, "kern" 1;
 }
 
 /* ── NAV ── */
@@ -42,17 +48,19 @@ body {
   display: flex; align-items: center; justify-content: space-between;
 }
 .site-nav .logo {
-  font-family: 'Noto Serif TC', serif;
-  font-size: 1.3rem; font-weight: 900;
+  font-family: 'Ma Shan Zheng', 'Noto Serif TC', serif;
+  font-size: 1.55rem; font-weight: 400;
   color: var(--pink);
-  letter-spacing: 4px;
+  letter-spacing: 6px;
   text-decoration: none;
-  text-shadow: 0 0 16px rgba(232,84,122,0.4);
+  text-shadow: 0 0 20px rgba(232,84,122,0.55), 0 0 40px rgba(232,84,122,0.2);
 }
 .site-nav .nav-links { display: flex; gap: 24px; list-style: none; }
 .site-nav .nav-links a {
-  color: var(--gold); font-size: 0.82rem;
-  text-decoration: none; letter-spacing: 1px;
+  color: var(--gold); font-size: 0.78rem;
+  text-decoration: none; letter-spacing: 2px;
+  font-family: 'Noto Sans TC', sans-serif;
+  font-weight: 300;
   transition: color 0.2s;
 }
 .site-nav .nav-links a:hover { color: var(--pink); }
@@ -90,12 +98,16 @@ body {
   margin-bottom: 10px;
 }
 .prod-card .card-name {
-  font-size: 0.82rem; font-weight: 600;
+  font-size: 0.82rem; font-weight: 500;
+  font-family: 'Noto Serif TC', serif;
   color: var(--cream); margin-bottom: 4px;
+  letter-spacing: 0.5px;
 }
 .prod-card .card-price {
-  font-size: 0.9rem; font-weight: 700;
+  font-size: 1rem; font-weight: 600;
+  font-family: 'EB Garamond', 'Noto Serif TC', serif;
   color: var(--gold); margin-bottom: 10px;
+  letter-spacing: 1px;
 }
 .prod-card .card-btn {
   width: 100%;
@@ -181,7 +193,12 @@ body {
 
 /* ── SECTION BLOCKS (商品詳情) ── */
 .content-section { border-top: 1px solid rgba(255,255,255,0.07); padding: 16px 0; }
-.content-section h3 { font-size: 0.85rem; font-weight: 700; color: var(--gold); margin-bottom: 10px; }
+.content-section h3 {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 0.95rem; font-weight: 700;
+  color: var(--gold); margin-bottom: 12px;
+  letter-spacing: 2px;
+}
 .content-section ul { padding-left: 1.2rem; font-size: 0.78rem; color: var(--cream-dim); line-height: 1.9; }
 .content-section ul li::marker { color: var(--pink); }
 .content-section p { font-size: 0.78rem; color: var(--cream-dim); line-height: 1.9; }
@@ -208,9 +225,11 @@ body {
 /* ── UTILITY ── */
 .page-wrap { padding-top: var(--nav-height); }
 .section-title {
-  font-size: 0.75rem; letter-spacing: 2px;
-  text-transform: uppercase; color: var(--muted);
-  margin-bottom: 16px;
+  font-family: 'Ma Shan Zheng', 'Noto Serif TC', serif;
+  font-size: 1.8rem; letter-spacing: 8px;
+  color: var(--gold);
+  margin-bottom: 24px;
+  text-shadow: 0 0 30px rgba(201,168,76,0.3);
 }
 
 /* ── RESPONSIVE ── */
@@ -389,10 +408,10 @@ body {
   flex: 1;
   object-fit: cover;
   object-position: top center;
-  opacity: 0.42;
-  filter: saturate(0.68) brightness(0.48) sepia(0.15);
+  opacity: 0.60;
+  filter: saturate(0.75) brightness(0.55);
 }
-/* Dark vignette overlay so top title + bottom product cards are readable */
+/* Subtle vignette — 保留美女清晰度，僅頂底微暗 */
 .products-section::before {
   content: '';
   position: absolute;
@@ -400,9 +419,10 @@ body {
   background: linear-gradient(
     to bottom,
     #1a1209 0%,
-    rgba(26,18,9,0.45) 22%,
-    rgba(26,18,9,0.35) 55%,
-    rgba(26,18,9,0.65) 80%,
+    rgba(26,18,9,0.25) 12%,
+    rgba(26,18,9,0.12) 40%,
+    rgba(26,18,9,0.18) 70%,
+    rgba(26,18,9,0.50) 88%,
     #1a1209 100%
   );
   z-index: 1;
