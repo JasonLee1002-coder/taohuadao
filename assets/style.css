@@ -327,14 +327,25 @@ body {
 }
 .mechanism-body {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
-  align-items: center;
+  grid-template-columns: 290px 1fr;
+  gap: 28px;
+  align-items: start;
 }
-@media (max-width: 640px) {
+@media (max-width: 700px) {
   .mechanism-body { grid-template-columns: 1fr; }
 }
-.mechanism-diagram { width: 100%; max-width: 380px; margin: 0 auto; display: block; }
+/* AI-generated illustration */
+.mechanism-img {
+  width: 100%; aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid rgba(232,84,122,0.3);
+  box-shadow:
+    0 0 40px rgba(232,84,122,0.18),
+    0 0 80px rgba(43,75,126,0.15),
+    inset 0 0 0 1px rgba(255,255,255,0.04);
+  display: block;
+}
 .mechanism-text h4 {
   font-size: 0.82rem; font-weight: 700;
   color: #E8547A; margin: 0 0 8px; letter-spacing: 1px;
@@ -359,4 +370,52 @@ body {
   border: 1px solid #2B4B7E;
   display: flex; align-items: center; justify-content: center;
   font-size: 0.68rem; font-weight: 700; color: #8ab0e0;
+}
+
+/* ── GIRLS MOSAIC BACKGROUND (products section) ── */
+.products-section {
+  position: relative;
+  overflow: hidden;
+}
+.girls-mosaic {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  gap: 2px;
+  z-index: 0;
+  pointer-events: none;
+}
+.mosaic-girl {
+  flex: 1;
+  object-fit: cover;
+  object-position: top center;
+  opacity: 0.42;
+  filter: saturate(0.68) brightness(0.48) sepia(0.15);
+}
+/* Dark vignette overlay so top title + bottom product cards are readable */
+.products-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    #1a1209 0%,
+    rgba(26,18,9,0.45) 22%,
+    rgba(26,18,9,0.35) 55%,
+    rgba(26,18,9,0.65) 80%,
+    #1a1209 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+.products-section .section-title,
+.products-grid {
+  position: relative;
+  z-index: 2;
+}
+/* Make product cards readable against girl background */
+.prod-card {
+  background: rgba(16,10,3,0.82) !important;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
 }
