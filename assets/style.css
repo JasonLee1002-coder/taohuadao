@@ -84,7 +84,7 @@ body {
   box-shadow: 0 8px 24px rgba(232,84,122,0.2);
 }
 .prod-card img {
-  width: 100%; height: 140px;
+  width: 100%; height: 210px;
   object-fit: contain; border-radius: 8px;
   background: rgba(232,84,122,0.05);
   margin-bottom: 10px;
@@ -310,3 +310,53 @@ body {
   transition: opacity 0.2s;
 }
 #chat-send:hover { opacity: 0.85; }
+
+/* ── MECHANISM SECTION ── */
+.mechanism-section {
+  background: linear-gradient(135deg, rgba(43,75,126,0.12) 0%, rgba(26,18,9,0) 100%);
+  border: 1px solid rgba(43,75,126,0.35);
+  border-radius: 16px;
+  padding: 28px 24px;
+  margin: 24px 0;
+}
+.mechanism-section h3 {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.05rem; font-weight: 700;
+  color: #C9A84C; margin-bottom: 18px;
+  letter-spacing: 2px;
+}
+.mechanism-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+@media (max-width: 640px) {
+  .mechanism-body { grid-template-columns: 1fr; }
+}
+.mechanism-diagram { width: 100%; max-width: 380px; margin: 0 auto; display: block; }
+.mechanism-text h4 {
+  font-size: 0.82rem; font-weight: 700;
+  color: #E8547A; margin: 0 0 8px; letter-spacing: 1px;
+}
+.mechanism-text p {
+  font-size: 0.8rem; line-height: 1.7;
+  color: rgba(232,213,176,0.80); margin-bottom: 14px;
+}
+.mechanism-steps {
+  list-style: none; padding: 0;
+}
+.mechanism-steps li {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 0.77rem; color: rgba(232,213,176,0.75);
+  padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.04);
+  line-height: 1.5;
+}
+.mechanism-steps li:last-child { border-bottom: none; }
+.mstep-num {
+  flex-shrink: 0; width: 22px; height: 22px;
+  border-radius: 50%; background: rgba(43,75,126,0.5);
+  border: 1px solid #2B4B7E;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.68rem; font-weight: 700; color: #8ab0e0;
+}
