@@ -28,16 +28,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const sendBtn = document.getElementById('chat-send');
   const msgs    = document.getElementById('chat-messages');
 
-  if (!fab) return; // 頁面未掛載 chat 元件時跳過
+  if (!fab || !win || !closeBtn || !input || !sendBtn || !msgs) return; // 頁面未掛載 chat 元件時跳過
 
   // Toggle open/close
   fab.addEventListener('click', () => {
     const open = win.classList.toggle('open');
-    fab.setAttribute('aria-expanded', open);
+    fab.setAttribute('aria-expanded', String(open));
   });
   closeBtn.addEventListener('click', () => {
     win.classList.remove('open');
-    fab.setAttribute('aria-expanded', false);
+    fab.setAttribute('aria-expanded', 'false');
   });
 
   // Send message
@@ -65,10 +65,17 @@ document.addEventListener('DOMContentLoaded', () => {
   function appendMsg(text, who) {
     const div = document.createElement('div');
     div.className = `msg msg-${who}`;
-    div.innerHTML = `
-      <div class="msg-sender">${who === 'rong' ? '蓉兒' : '您'}</div>
-      <div class="msg-bubble">${text}</div>
-    `;
+
+    const sender = document.createElement('div');
+    sender.className = 'msg-sender';
+    sender.textContent = who === 'rong' ? '蓉兒' : '您';
+
+    const bubble = document.createElement('div');
+    bubble.className = 'msg-bubble';
+    bubble.textContent = text;
+
+    div.appendChild(sender);
+    div.appendChild(bubble);
     msgs.appendChild(div);
     msgs.scrollTop = msgs.scrollHeight;
   }
