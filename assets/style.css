@@ -19,6 +19,10 @@
   --muted:  #8a7060;
   --card-bg: #23180d;
   --border:  #3a2510;
+  --cream-dim: #c8b898;   /* dimmed body text */
+  --ink-deep:  #120d07;   /* deeper-than-ink dark (footer bg) */
+  --nav-height: 56px;     /* fixed nav height */
+  --green-light: #a8d4b8; /* light green for pill strong text */
 }
 
 body {
@@ -55,7 +59,7 @@ body {
 
 /* ── FOOTER ── */
 .site-footer {
-  background: #120d07;
+  background: var(--ink-deep);
   border-top: 1px solid var(--border);
   text-align: center;
   padding: 20px 16px;
@@ -154,13 +158,13 @@ body {
 .faq-a {
   padding: 0 16px;
   max-height: 0; overflow: hidden;
-  font-size: 0.77rem; color: #c8b898; line-height: 1.8;
+  font-size: 0.77rem; color: var(--cream-dim); line-height: 1.8;
   transition: max-height 0.3s ease, padding 0.3s ease;
   background: rgba(43,75,126,0.07);
   border-top: 0px solid rgba(43,75,126,0.2);
 }
 .faq-item.open .faq-a {
-  max-height: 200px;
+  max-height: 800px;
   padding: 10px 16px;
   border-top-width: 1px;
 }
@@ -173,22 +177,22 @@ body {
   border-radius: 20px; padding: 4px 14px;
   font-size: 0.75rem; color: var(--green);
 }
-.ingr-pill strong { color: #a8d4b8; }
+.ingr-pill strong { color: var(--green-light); }
 
 /* ── SECTION BLOCKS (商品詳情) ── */
 .content-section { border-top: 1px solid rgba(255,255,255,0.07); padding: 16px 0; }
 .content-section h3 { font-size: 0.85rem; font-weight: 700; color: var(--gold); margin-bottom: 10px; }
-.content-section ul { padding-left: 1.2rem; font-size: 0.78rem; color: #c8b898; line-height: 1.9; }
+.content-section ul { padding-left: 1.2rem; font-size: 0.78rem; color: var(--cream-dim); line-height: 1.9; }
 .content-section ul li::marker { color: var(--pink); }
-.content-section p { font-size: 0.78rem; color: #c8b898; line-height: 1.9; }
+.content-section p { font-size: 0.78rem; color: var(--cream-dim); line-height: 1.9; }
 
 /* ── BREADCRUMB ── */
 .breadcrumb {
   padding: 10px 32px;
   font-size: 0.72rem; color: var(--muted);
-  background: #23180d;
+  background: var(--card-bg);
   border-bottom: 1px solid var(--border);
-  margin-top: 56px; /* nav height */
+  margin-top: var(--nav-height);
 }
 .breadcrumb a { color: var(--muted); text-decoration: none; }
 .breadcrumb a:hover { color: var(--pink); }
@@ -202,9 +206,17 @@ body {
 }
 
 /* ── UTILITY ── */
-.page-wrap { padding-top: 56px; }
+.page-wrap { padding-top: var(--nav-height); }
 .section-title {
   font-size: 0.75rem; letter-spacing: 2px;
   text-transform: uppercase; color: var(--muted);
   margin-bottom: 16px;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 640px) {
+  .related-grid { grid-template-columns: repeat(2, 1fr); }
+  .site-nav { padding: 10px 16px; }
+  .breadcrumb { padding: 8px 16px; }
+  .products-section { padding: 40px 16px; }
 }
