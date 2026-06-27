@@ -1,0 +1,210 @@
+/* =============================================
+   桃花島 — 全站共用樣式
+   色盤: 深墨 #1A1209 | 桃紅 #E8547A | 金 #C9A84C | 翠綠 #4A9B6F | 靛藍 #2B4B7E
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;600&family=EB+Garamond&display=swap');
+
+/* Reset */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* Root vars */
+:root {
+  --ink:    #1A1209;
+  --pink:   #E8547A;
+  --gold:   #C9A84C;
+  --green:  #4A9B6F;
+  --blue:   #2B4B7E;
+  --cream:  #e8d5b0;
+  --muted:  #8a7060;
+  --card-bg: #23180d;
+  --border:  #3a2510;
+}
+
+body {
+  background: var(--ink);
+  color: var(--cream);
+  font-family: 'Noto Sans TC', sans-serif;
+  line-height: 1.6;
+}
+
+/* ── NAV ── */
+.site-nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(26,18,9,0.92);
+  border-bottom: 2px solid var(--pink);
+  backdrop-filter: blur(8px);
+  padding: 12px 32px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.site-nav .logo {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.3rem; font-weight: 900;
+  color: var(--pink);
+  letter-spacing: 4px;
+  text-decoration: none;
+  text-shadow: 0 0 16px rgba(232,84,122,0.4);
+}
+.site-nav .nav-links { display: flex; gap: 24px; list-style: none; }
+.site-nav .nav-links a {
+  color: var(--gold); font-size: 0.82rem;
+  text-decoration: none; letter-spacing: 1px;
+  transition: color 0.2s;
+}
+.site-nav .nav-links a:hover { color: var(--pink); }
+
+/* ── FOOTER ── */
+.site-footer {
+  background: #120d07;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  padding: 20px 16px;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+/* ── PRODUCT CARD ── */
+.prod-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 12px;
+  text-align: center;
+  text-decoration: none;
+  display: flex; flex-direction: column; align-items: center;
+  transition: border-color 0.25s, transform 0.25s, box-shadow 0.25s;
+}
+.prod-card:hover {
+  border-color: var(--pink);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(232,84,122,0.2);
+}
+.prod-card img {
+  width: 100%; height: 140px;
+  object-fit: contain; border-radius: 8px;
+  background: rgba(232,84,122,0.05);
+  margin-bottom: 10px;
+}
+.prod-card .card-name {
+  font-size: 0.82rem; font-weight: 600;
+  color: var(--cream); margin-bottom: 4px;
+}
+.prod-card .card-price {
+  font-size: 0.9rem; font-weight: 700;
+  color: var(--gold); margin-bottom: 10px;
+}
+.prod-card .card-btn {
+  width: 100%;
+  background: rgba(232,84,122,0.12);
+  border: 1px solid rgba(232,84,122,0.35);
+  color: var(--pink);
+  border-radius: 20px; padding: 6px 0;
+  font-size: 0.75rem; cursor: pointer;
+  font-family: 'Noto Sans TC', sans-serif;
+  transition: background 0.2s;
+}
+.prod-card .card-btn:hover { background: rgba(232,84,122,0.22); }
+
+/* ── BUTTONS ── */
+.btn-primary {
+  background: linear-gradient(135deg, var(--pink), var(--gold));
+  color: var(--ink); border: none;
+  border-radius: 8px; padding: 13px 0;
+  font-size: 0.92rem; font-weight: 700;
+  font-family: 'Noto Sans TC', sans-serif;
+  cursor: pointer; width: 100%;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 18px rgba(232,84,122,0.38);
+  transition: opacity 0.2s, transform 0.15s;
+}
+.btn-primary:hover { opacity: 0.9; transform: translateY(-1px); }
+
+.btn-secondary {
+  background: transparent;
+  color: var(--gold); border: 1.5px solid var(--gold);
+  border-radius: 8px; padding: 10px 0;
+  font-size: 0.85rem;
+  font-family: 'Noto Sans TC', sans-serif;
+  cursor: pointer; width: 100%;
+  transition: background 0.2s;
+}
+.btn-secondary:hover { background: rgba(201,168,76,0.1); }
+
+/* ── SPEC TABLE (商品詳情頁) ── */
+.spec-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+.spec-table tr { border-bottom: 1px solid rgba(255,255,255,0.06); }
+.spec-table td { padding: 7px 4px; font-size: 0.78rem; }
+.spec-table td:first-child { color: var(--muted); white-space: nowrap; width: 90px; }
+.spec-table td:last-child { color: var(--cream); }
+
+/* ── FAQ ACCORDION ── */
+.faq-list { display: flex; flex-direction: column; gap: 8px; }
+.faq-item { border: 1px solid rgba(43,75,126,0.4); border-radius: 8px; overflow: hidden; }
+.faq-q {
+  padding: 11px 16px;
+  background: rgba(43,75,126,0.15);
+  color: var(--cream);
+  font-size: 0.8rem; font-weight: 600;
+  cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center;
+  user-select: none;
+}
+.faq-q .arrow { color: var(--blue); font-size: 1rem; transition: transform 0.25s; }
+.faq-item.open .faq-q .arrow { transform: rotate(180deg); }
+.faq-a {
+  padding: 0 16px;
+  max-height: 0; overflow: hidden;
+  font-size: 0.77rem; color: #c8b898; line-height: 1.8;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+  background: rgba(43,75,126,0.07);
+  border-top: 0px solid rgba(43,75,126,0.2);
+}
+.faq-item.open .faq-a {
+  max-height: 200px;
+  padding: 10px 16px;
+  border-top-width: 1px;
+}
+
+/* ── INGREDIENT PILLS ── */
+.ingr-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.ingr-pill {
+  background: rgba(74,155,111,0.12);
+  border: 1px solid rgba(74,155,111,0.4);
+  border-radius: 20px; padding: 4px 14px;
+  font-size: 0.75rem; color: var(--green);
+}
+.ingr-pill strong { color: #a8d4b8; }
+
+/* ── SECTION BLOCKS (商品詳情) ── */
+.content-section { border-top: 1px solid rgba(255,255,255,0.07); padding: 16px 0; }
+.content-section h3 { font-size: 0.85rem; font-weight: 700; color: var(--gold); margin-bottom: 10px; }
+.content-section ul { padding-left: 1.2rem; font-size: 0.78rem; color: #c8b898; line-height: 1.9; }
+.content-section ul li::marker { color: var(--pink); }
+.content-section p { font-size: 0.78rem; color: #c8b898; line-height: 1.9; }
+
+/* ── BREADCRUMB ── */
+.breadcrumb {
+  padding: 10px 32px;
+  font-size: 0.72rem; color: var(--muted);
+  background: #23180d;
+  border-bottom: 1px solid var(--border);
+  margin-top: 56px; /* nav height */
+}
+.breadcrumb a { color: var(--muted); text-decoration: none; }
+.breadcrumb a:hover { color: var(--pink); }
+
+/* ── RELATED GRID ── */
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 0 32px 32px;
+}
+
+/* ── UTILITY ── */
+.page-wrap { padding-top: 56px; }
+.section-title {
+  font-size: 0.75rem; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--muted);
+  margin-bottom: 16px;
+}
