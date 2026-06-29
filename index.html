@@ -7,13 +7,16 @@
   <link rel="stylesheet" href="assets/style.css"/>
   <style>
     /* ── HERO ── */
+    /* 📌 圖片說明：assets/img/scene-hero.jpg
+       場景：肌肉猛男（黑色緊身內褲）站立居中，周圍3-4名美女精疲力盡側躺、慵懶仰靠
+       生圖後放置此路徑即自動套用 */
     .hero {
       min-height: 100vh;
       background:
-        radial-gradient(ellipse at 18% 25%, rgba(232,84,122,0.22) 0%, transparent 50%),
-        radial-gradient(ellipse at 78% 65%, rgba(74,155,111,0.14) 0%, transparent 45%),
-        radial-gradient(ellipse at 58% 18%, rgba(201,168,76,0.10) 0%, transparent 38%),
-        linear-gradient(160deg, rgba(13,8,5,0.72) 0%, rgba(26,18,9,0.65) 45%, rgba(14,10,5,0.78) 100%),
+        radial-gradient(ellipse at 18% 25%, rgba(232,84,122,0.18) 0%, transparent 50%),
+        radial-gradient(ellipse at 78% 65%, rgba(201,168,76,0.10) 0%, transparent 45%),
+        linear-gradient(to bottom, rgba(13,8,5,0.35) 0%, rgba(26,18,9,0.45) 55%, rgba(14,10,5,0.88) 100%),
+        url('assets/img/scene-hero.jpg') center 20%/cover no-repeat,
         url('assets/img/hero-island.jpg') center/cover no-repeat;
       display: flex; align-items: center; justify-content: center;
       position: relative; overflow: hidden;
@@ -29,24 +32,27 @@
     .ink-blob-2 { width: 250px; height: 90px;  background: rgba(74,155,111,0.06);  bottom: 18%; right: -2%; transform: rotate(22deg); }
     .ink-blob-3 { width: 180px; height: 70px;  background: rgba(201,168,76,0.05);  top: 55%; left: 58%; transform: rotate(-32deg); }
 
-    /* ── FEMALE CHARACTER THUMBNAILS (decorative) ── */
+    /* ── SCENE SILHOUETTES (decorative overlay) ── */
+    /* 當 scene-hero.jpg 存在時，這些裝飾圖自動淡出 */
     .hero-girls { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
     .hero-girl {
       position: absolute; bottom: 0;
-      width: clamp(120px, 16vw, 220px);
-      object-fit: cover; object-position: top;
-      opacity: 0.13;
-      filter: saturate(0.4) sepia(0.3) brightness(0.7);
-      mask-image: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.6) 60%, transparent 100%);
-      -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.6) 60%, transparent 100%);
+      width: clamp(120px, 18vw, 260px);
+      object-fit: cover; object-position: top center;
+      opacity: 0.22;
+      filter: saturate(0.3) sepia(0.4) brightness(0.6);
+      mask-image: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.7) 50%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.7) 50%, transparent 100%);
       border-radius: 4px 4px 0 0;
+      mix-blend-mode: luminosity;
     }
-    .hero-girl-1 { left: 2%; height: clamp(200px, 38vh, 360px); }
-    .hero-girl-2 { left: 14%; height: clamp(240px, 45vh, 430px); opacity: 0.09; }
-    .hero-girl-3 { right: 2%; height: clamp(200px, 38vh, 360px); transform: scaleX(-1); }
+    .hero-girl-1 { left: 2%; height: clamp(200px, 42vh, 400px); }
+    .hero-girl-2 { left: 16%; height: clamp(240px, 50vh, 460px); opacity: 0.14; }
+    .hero-girl-3 { right: 2%; height: clamp(200px, 42vh, 400px); transform: scaleX(-1); }
     @media (max-width: 600px) {
       .hero-girl-2 { display: none; }
-      .hero-girl-1 { left: -2%; } .hero-girl-3 { right: -2%; }
+      .hero-girl-1 { left: -2%; opacity: 0.18; }
+      .hero-girl-3 { right: -2%; opacity: 0.18; }
     }
 
     /* Falling petals */
@@ -149,8 +155,8 @@
     </div>
     <div class="hero-content">
       <h1 class="hero-title">桃花島</h1>
-      <p class="hero-sub">花開彼岸 · 私密嚴選</p>
-      <a href="#products" class="hero-cta">🌸 立即選購</a>
+      <p class="hero-sub">讓她徹夜難忘 · 私密嚴選</p>
+      <a href="#products" class="hero-cta">立即選購</a>
     </div>
   </section>
 
