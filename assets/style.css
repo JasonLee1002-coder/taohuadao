@@ -284,12 +284,87 @@ body {
   text-shadow: 0 0 30px rgba(201,168,76,0.3);
 }
 
+/* ── NAV HAMBURGER (hidden on desktop, shown on mobile) ── */
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  background: none; border: none; cursor: pointer;
+  padding: 6px 4px; flex-shrink: 0;
+}
+.nav-hamburger span {
+  display: block; width: 22px; height: 2px;
+  background: var(--gold); border-radius: 2px;
+  transition: transform 0.25s, opacity 0.25s;
+}
+.site-nav.nav-open .nav-hamburger span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.site-nav.nav-open .nav-hamburger span:nth-child(2) { opacity: 0; }
+.site-nav.nav-open .nav-hamburger span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
 /* ── RESPONSIVE ── */
 @media (max-width: 640px) {
-  .related-grid { grid-template-columns: repeat(2, 1fr); }
-  .site-nav { padding: 10px 16px; }
+  /* NAV — hamburger pattern */
+  .nav-hamburger { display: flex; }
+  .site-nav {
+    padding: 0 16px;
+    min-height: var(--nav-height);
+    height: auto;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .site-nav .logo { font-size: 1.2rem; letter-spacing: 3px; }
+  .site-nav .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    gap: 0;
+    padding: 8px 0 12px;
+    border-top: 1px solid rgba(232,84,122,0.25);
+    margin-top: 8px;
+  }
+  .site-nav.nav-open .nav-links { display: flex; }
+  .site-nav .nav-links li { border-bottom: 1px solid rgba(255,255,255,0.05); }
+  .site-nav .nav-links a {
+    display: block; padding: 12px 4px;
+    font-size: 0.85rem; letter-spacing: 1px;
+  }
+
+  /* BREADCRUMB */
   .breadcrumb { padding: 8px 16px; }
+
+  /* PRODUCTS SECTION (homepage) */
   .products-section { padding: 40px 16px; }
+
+  /* PRODUCT DETAIL — override inline page styles */
+  .prod-main   { padding: 16px !important; gap: 20px !important; }
+  .prod-content { padding: 0 16px 24px !important; }
+  .related-section { padding: 0 16px 24px !important; }
+  .mechanism-section { padding: 18px 14px !important; margin: 16px 0 !important; }
+
+  /* RELATED GRID */
+  .related-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 16px 24px;
+    gap: 10px;
+  }
+
+  /* SPEC TABLE */
+  .spec-table td { font-size: 0.72rem; padding: 7px 2px; }
+  .spec-table td:first-child { width: 68px; }
+
+  /* FAQ */
+  .faq-q { font-size: 0.75rem; padding: 10px 12px; }
+
+  /* CHAT WIDGET — critical: prevent overflow on 375px screens */
+  #chat-fab { bottom: 20px; right: 20px; width: 52px; height: 52px; font-size: 1.4rem; }
+  #chat-win {
+    width: calc(100vw - 24px);
+    right: 12px;
+    left: 12px;
+    max-height: 420px;
+    bottom: 84px;
+  }
 }
 
 /* ── CHAT WIDGET ── */

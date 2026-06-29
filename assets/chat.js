@@ -21,6 +21,22 @@ function rongMatch(msg) {
 
 // ── DOM ready ──
 document.addEventListener('DOMContentLoaded', () => {
+  // ── Nav hamburger ──
+  const ham   = document.querySelector('.nav-hamburger');
+  const navEl = document.querySelector('.site-nav');
+  if (ham && navEl) {
+    ham.addEventListener('click', () => {
+      const open = navEl.classList.toggle('nav-open');
+      ham.setAttribute('aria-expanded', String(open));
+    });
+    navEl.querySelectorAll('.nav-links a').forEach(a => {
+      a.addEventListener('click', () => {
+        navEl.classList.remove('nav-open');
+        ham.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
   const fab     = document.getElementById('chat-fab');
   const win     = document.getElementById('chat-win');
   const closeBtn= document.getElementById('chat-close');
