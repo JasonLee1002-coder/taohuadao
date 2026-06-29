@@ -3,8 +3,8 @@
    色盤: 深墨 #1A1209 | 桃紅 #E8547A | 金 #C9A84C | 翠綠 #4A9B6F | 靛藍 #2B4B7E
    ============================================= */
 
-/* Premium font stack — 毛筆標題 + 優雅襯線 + 現代無襯線 */
-@import url('https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+TC:wght@500;600;700;900&family=Noto+Sans+TC:wght@300;400;500;600&family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Cinzel:wght@600;700&display=swap');
+/* 字體系統：毛筆(品牌) + 宋體(商品標題) + 黑體(body) + Garamond(價格/英文) */
+@import url('https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+TC:wght@500;600;700;900&family=Noto+Sans+TC:wght@400;500;600&family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&display=swap');
 
 /* Reset */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -30,7 +30,7 @@ body {
   background: var(--ink);
   color: var(--cream);
   font-family: 'Noto Sans TC', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -146,6 +146,46 @@ body {
 }
 .btn-secondary:hover { background: rgba(201,168,76,0.1); }
 
+/* ── PRODUCT PAGE TYPOGRAPHY (全站統一，商品詳情頁) ── */
+.prod-name {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 1.35rem; font-weight: 700;
+  color: #f5e6c8; line-height: 1.4;
+  margin-bottom: 4px; letter-spacing: 2px;
+}
+.prod-name-en {
+  font-family: 'EB Garamond', serif;
+  font-size: 0.88rem; font-style: italic;
+  color: #C9A84C; margin-bottom: 6px; letter-spacing: 3px;
+}
+.prod-sub {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 0.75rem; color: #8a7060;
+  margin-bottom: 14px; letter-spacing: 1px;
+}
+.prod-badge {
+  display: inline-block;
+  background: rgba(232,84,122,0.15);
+  border: 1px solid #E8547A; color: #E8547A;
+  font-size: 0.68rem; padding: 3px 12px;
+  border-radius: 20px; margin-bottom: 8px; margin-right: 6px;
+  font-family: 'Noto Sans TC', sans-serif;
+}
+.prod-price-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 16px; }
+.prod-price {
+  font-family: 'EB Garamond', serif;
+  font-size: 1.9rem; font-weight: 600;
+  color: #C9A84C;
+  text-shadow: 0 0 14px rgba(201,168,76,0.38);
+}
+.prod-unit { font-family: 'Noto Sans TC', sans-serif; font-size: 0.75rem; color: #8a7060; }
+.prod-main-img {
+  width: 100%; border-radius: 12px;
+  border: 1.5px solid rgba(232,84,122,0.3);
+  box-shadow: 0 0 28px rgba(232,84,122,0.1);
+  background: rgba(232,84,122,0.04); display: block;
+}
+
 /* ── SPEC TABLE (商品詳情頁) ── */
 .spec-table { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
 .spec-table tr { border-bottom: 1px solid rgba(255,255,255,0.06); }
@@ -160,10 +200,12 @@ body {
   padding: 11px 16px;
   background: rgba(43,75,126,0.15);
   color: var(--cream);
-  font-size: 0.8rem; font-weight: 600;
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 0.8rem; font-weight: 500;
   cursor: pointer;
   display: flex; justify-content: space-between; align-items: center;
   user-select: none;
+  width: 100%; border: none; text-align: left;
 }
 .faq-q .arrow { color: var(--blue); font-size: 1rem; transition: transform 0.25s; }
 .faq-item.open .faq-q .arrow { transform: rotate(180deg); }
@@ -195,13 +237,23 @@ body {
 .content-section { border-top: 1px solid rgba(255,255,255,0.07); padding: 16px 0; }
 .content-section h3 {
   font-family: 'Noto Serif TC', serif;
-  font-size: 0.95rem; font-weight: 700;
+  font-size: 0.92rem; font-weight: 700;
   color: var(--gold); margin-bottom: 12px;
   letter-spacing: 2px;
 }
-.content-section ul { padding-left: 1.2rem; font-size: 0.78rem; color: var(--cream-dim); line-height: 1.9; }
+.content-section ul {
+  padding-left: 1.2rem;
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 0.78rem; color: var(--cream-dim); line-height: 1.9;
+}
 .content-section ul li::marker { color: var(--pink); }
-.content-section p { font-size: 0.78rem; color: var(--cream-dim); line-height: 1.9; }
+.content-section p {
+  font-family: 'Noto Sans TC', sans-serif;
+  font-size: 0.78rem; color: var(--cream-dim); line-height: 1.9;
+}
+.faq-a {
+  font-family: 'Noto Sans TC', sans-serif;
+}
 
 /* ── BREADCRUMB ── */
 .breadcrumb {
