@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>極致愉悅 Ultimate Pleasure 男士延緩噴劑 — 桃花島</title>
+  <link rel="stylesheet" href="../assets/style.css"/>
+  <style>
+    .prod-main { display: grid; grid-template-columns: 260px 1fr; gap: 32px; padding: 32px; max-width: 1000px; margin: 0 auto; }
+    @media (max-width: 680px) { .prod-main { grid-template-columns: 1fr; } }
+    .prod-main-img { width: 100%; border-radius: 12px; border: 1.5px solid rgba(201,168,76,0.35); box-shadow: 0 0 36px rgba(201,168,76,0.15), 0 0 60px rgba(232,84,122,0.08); background: rgba(16,10,3,0.6); display: block; }
+    .prod-badge { display: inline-block; background: rgba(201,168,76,0.15); border: 1px solid #C9A84C; color: #C9A84C; font-size: 0.68rem; padding: 3px 12px; border-radius: 20px; margin-bottom: 6px; margin-right: 6px; }
+    .prod-badge-tw { background: rgba(74,155,111,0.15); border-color: #4A9B6F; color: #4A9B6F; }
+    .prod-name { font-family: 'Ma Shan Zheng', 'Noto Serif TC', serif; font-size: 1.5rem; font-weight: 400; color: #f5e6c8; line-height: 1.35; margin-bottom: 4px; letter-spacing: 3px; }
+    .prod-name-en { font-family: 'EB Garamond', serif; font-size: 0.95rem; color: #C9A84C; margin-bottom: 6px; letter-spacing: 3px; font-style: italic; }
+    .prod-sub { font-size: 0.78rem; color: #8a7060; margin-bottom: 16px; letter-spacing: 1px; }
+    .prod-price-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 16px; }
+    .prod-price { font-family: 'EB Garamond', serif; font-size: 2rem; font-weight: 600; color: #C9A84C; text-shadow: 0 0 16px rgba(201,168,76,0.4); }
+    .prod-unit { font-size: 0.75rem; color: #8a7060; }
+    .btn-gap { height: 10px; }
+    .prod-content { padding: 0 32px 32px; max-width: 1000px; margin: 0 auto; }
+    .related-section { padding: 0 32px 40px; }
+    .related-section h3 { font-family: 'Noto Serif TC', serif; font-size: 0.9rem; font-weight: 700; color: #C9A84C; margin-bottom: 16px; letter-spacing: 2px; }
+
+    /* Feature highlights (3 icons) */
+    .feature-pills { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin: 14px 0; }
+    .feature-pill {
+      background: rgba(201,168,76,0.07);
+      border: 1px solid rgba(201,168,76,0.25);
+      border-radius: 10px; padding: 10px 8px;
+      text-align: center;
+    }
+    .feature-pill-icon { font-size: 1.3rem; margin-bottom: 4px; }
+    .feature-pill-title { font-size: 0.72rem; font-weight: 700; color: #C9A84C; margin-bottom: 2px; }
+    .feature-pill-desc { font-size: 0.65rem; color: #8a7060; line-height: 1.4; }
+
+    /* 2X banner */
+    .twox-banner {
+      background: linear-gradient(135deg, rgba(201,168,76,0.12) 0%, rgba(201,168,76,0.05) 100%);
+      border: 1px solid rgba(201,168,76,0.35);
+      border-radius: 12px; padding: 14px 18px; margin: 12px 0;
+      display: flex; align-items: center; gap: 14px;
+    }
+    .twox-num { font-family: 'EB Garamond', serif; font-size: 2.4rem; font-weight: 700; color: #C9A84C; line-height: 1; }
+    .twox-text { font-size: 0.75rem; color: #c8a850; line-height: 1.5; }
+    .twox-sub { font-size: 0.68rem; color: #8a7060; }
+
+    /* Benefit tags */
+    .benefit-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+    .benefit-tag {
+      font-size: 0.68rem; padding: 4px 10px;
+      border-radius: 20px;
+      background: rgba(74,155,111,0.12); border: 1px solid rgba(74,155,111,0.35);
+      color: #7dd4a0;
+    }
+
+    /* Doctor endorsement */
+    .doctor-card {
+      display: flex; align-items: center; gap: 14px;
+      background: rgba(43,75,126,0.12); border: 1px solid rgba(43,75,126,0.3);
+      border-radius: 10px; padding: 14px 16px; margin: 14px 0;
+    }
+    .doctor-icon { font-size: 2rem; }
+    .doctor-name { font-family: 'Noto Serif TC', serif; font-size: 0.9rem; font-weight: 700; color: #f5e6c8; }
+    .doctor-title { font-size: 0.7rem; color: #8a7060; margin-top: 2px; }
+
+    /* Cert badges */
+    .cert-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-top: 14px; }
+    .cert-card {
+      text-align: center; padding: 10px 6px;
+      background: rgba(26,18,9,0.4); border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 8px;
+    }
+    .cert-icon { font-size: 1.2rem; margin-bottom: 4px; }
+    .cert-title { font-size: 0.68rem; font-weight: 700; color: #C9A84C; margin-bottom: 2px; }
+    .cert-desc { font-size: 0.62rem; color: #8a7060; line-height: 1.4; }
+
+    /* Flyer */
+    .flyer-img { width: 100%; border-radius: 12px; margin: 24px 0; display: block; box-shadow: 0 8px 40px rgba(0,0,0,0.5); }
+
+    @media (max-width: 640px) {
+      .feature-pills { grid-template-columns: 1fr; }
+      .cert-row { grid-template-columns: repeat(3,1fr); }
+      .twox-banner { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="site-nav">
+    <a href="../index.html" class="logo">桃花島</a>
+    <ul class="nav-links">
+      <li><a href="../index.html#products">商品</a></li>
+      <li><a href="#">購物須知</a></li>
+      <li><a href="#">客服蓉兒</a></li>
+      <li><a href="#">貨態查詢</a></li>
+    </ul>
+  </nav>
+
+  <div class="breadcrumb">
+    <a href="../index.html">首頁</a> › <a href="../index.html#products">商品</a> › 極致愉悅 男士延緩噴劑
+  </div>
+
+  <div class="prod-main">
+    <!-- Left: Product Image -->
+    <div>
+      <img class="prod-main-img"
+        src="../assets/img/ultimate-pleasure-bottle.png"
+        alt="極致愉悅 Ultimate Pleasure 男士延緩噴劑"/>
+    </div>
+
+    <!-- Right: Info -->
+    <div>
+      <span class="prod-badge">🌸 桃花島嚴選</span>
+      <span class="prod-badge prod-badge-tw">🇹🇼 台灣製造</span>
+
+      <h1 class="prod-name">極致愉悅<br/>男士延緩噴劑</h1>
+      <p class="prod-name-en">ULTIMATE PLEASURE · Delay Spray</p>
+      <p class="prod-sub">PROGEN 普健生醫 ｜ sPPT® 激光精粹 專利技術</p>
+
+      <!-- Features -->
+      <div class="feature-pills">
+        <div class="feature-pill">
+          <div class="feature-pill-icon">⏱</div>
+          <div class="feature-pill-title">延時掌控力</div>
+          <div class="feature-pill-desc">降低敏感度<br/>延長愉悅時刻</div>
+        </div>
+        <div class="feature-pill">
+          <div class="feature-pill-icon">🎯</div>
+          <div class="feature-pill-title">精準噴霧設計</div>
+          <div class="feature-pill-desc">局部作用<br/>快速吸收</div>
+        </div>
+        <div class="feature-pill">
+          <div class="feature-pill-icon">🌿</div>
+          <div class="feature-pill-title">溫和植萃配方</div>
+          <div class="feature-pill-desc">嚴選草本精華<br/>安心無負擔</div>
+        </div>
+      </div>
+
+      <!-- 2X Badge -->
+      <div class="twox-banner">
+        <div class="twox-num">2X</div>
+        <div>
+          <div class="twox-text">延時效果提升 2 倍 · 科學實證</div>
+          <div class="twox-sub">sPPT® 激光精粹 專利技術，有效延時</div>
+        </div>
+      </div>
+
+      <!-- Benefit tags -->
+      <div class="benefit-tags">
+        <span class="benefit-tag">✓ 不麻木不影響快感</span>
+        <span class="benefit-tag">✓ 清爽不黏膩不染色</span>
+        <span class="benefit-tag">✓ 隨身便利隨時掌控</span>
+      </div>
+
+      <div class="prod-price-row">
+        <span class="prod-price">NT$1,080</span>
+        <span class="prod-unit">/ 瓶</span>
+      </div>
+
+      <button class="btn-primary">🛒 立即訂購</button>
+      <div class="btn-gap"></div>
+      <button class="btn-secondary">＋ 加入購物車</button>
+    </div>
+  </div>
+
+  <!-- CONTENT SECTIONS -->
+  <div class="prod-content">
+
+    <!-- 🔬 機制說明 — 最前面 -->
+    <div class="content-section mechanism-section">
+      <h3>🔬 藥物作用原理</h3>
+      <div class="mechanism-body">
+        <img class="mechanism-img" src="../assets/img/mech-spray.jpg" alt="sPPT激光精粹神經感受器作用機制示意圖"
+          onerror="this.src='../assets/img/mech-pde5.jpg'"/>
+        <div class="mechanism-text">
+          <h4>sPPT® 激光精粹 局部神經調節機制</h4>
+          <p>極致愉悅採用專利 sPPT® 激光精粹技術，透過精準噴霧將活性成分快速透過皮膚吸收，選擇性調降龜頭感覺神經末梢的敏感度，延長親密時光而不影響整體快感體驗。</p>
+          <ul class="mechanism-steps">
+            <li><span class="mstep-num">1</span> 噴劑接觸皮膚，sPPT® 激光精粹快速穿透角質層</li>
+            <li><span class="mstep-num">2</span> 活性成分到達感覺神經末梢，選擇性降低 Na⁺ 通道敏感度</li>
+            <li><span class="mstep-num">3</span> 神經衝動閾值提升 → 刺激需達更高強度才觸發射精反射</li>
+            <li><span class="mstep-num">4</span> 整體快感與勃起功能完全保留，僅延遲射精時機</li>
+            <li><span class="mstep-num">5</span> 無西藥成分、無激素、無全身副作用，草本安心配方</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-section">
+      <h3>⚡ 主要功效</h3>
+      <p>全球第一款結合 sPPT® 激光精粹專利技術的男士延緩噴劑，科學實證延時效果提升 2 倍。局部精準作用，快速吸收，不影響快感體驗，不麻木，讓您掌控節奏，享受極致親密時光。</p>
+      <div class="benefit-tags" style="margin-top:10px">
+        <span class="benefit-tag">延時掌控力↑2X</span>
+        <span class="benefit-tag">局部快速吸收</span>
+        <span class="benefit-tag">不影響快感</span>
+        <span class="benefit-tag">無西藥成分</span>
+        <span class="benefit-tag">台灣 ISO 認證製造</span>
+      </div>
+    </div>
+
+    <div class="content-section">
+      <h3>📋 使用說明</h3>
+      <ul>
+        <li>房事前 <strong style="color:#C9A84C">10-15 分鐘</strong>，將適量噴劑噴於龜頭及冠狀溝處</li>
+        <li>輕柔按摩使其充分吸收即可</li>
+        <li>依個人需求調整用量，建議初次使用先少量測試</li>
+        <li>每次使用 1-3 下噴霧，視個人情況調整</li>
+        <li>外用產品，禁止口服；避免接觸眼睛</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h3>👥 適用對象</h3>
+      <ul>
+        <li>想延長表現時間、提升自信的男性</li>
+        <li>追求高品質親密體驗的您</li>
+        <li>希望自然掌控節奏，不依賴口服藥物者</li>
+        <li>重視產品安全性（無西藥、無激素）的使用者</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h3>⚠️ 注意事項</h3>
+      <ul>
+        <li>本品為外用噴劑，禁止口服</li>
+        <li>對成分過敏者請勿使用，使用前建議先在手腕內側少量測試</li>
+        <li>使用後如有嚴重不適請立即停用並就醫</li>
+        <li>請置於兒童無法取得處；避免高溫日曬環境存放</li>
+        <li>噴劑如與伴侶黏膜接觸，可能引起輕微麻木感，建議使用後以清水沖洗</li>
+      </ul>
+    </div>
+
+    <!-- Doctor Endorsement -->
+    <div class="content-section">
+      <h3>👨‍⚕️ 專業醫師推薦</h3>
+      <div class="doctor-card">
+        <div class="doctor-icon">🩺</div>
+        <div>
+          <div class="doctor-name">李嘉文 醫師</div>
+          <div class="doctor-title">泌尿科專科醫師 · 專業推薦</div>
+          <p style="font-size:0.75rem;color:#8a7060;margin-top:6px;line-height:1.6">
+            「sPPT® 激光精粹技術透過精準的局部作用，在不影響整體感受的前提下有效延長表現時間，是安全且有效的非藥物選擇。」
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="content-section">
+      <h3>🏆 品質保證</h3>
+      <div class="cert-row">
+        <div class="cert-card">
+          <div class="cert-icon">⚗️</div>
+          <div class="cert-title">專利成分</div>
+          <div class="cert-desc">sPPT® 激光精粹<br/>科學實證有效</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">✅</div>
+          <div class="cert-title">安心保證</div>
+          <div class="cert-desc">無西藥成分<br/>無激素</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-icon">🏭</div>
+          <div class="cert-title">品質認證</div>
+          <div class="cert-desc">ISO 認證工廠<br/>台灣製造</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Full flyer image -->
+    <div class="content-section">
+      <h3>📄 產品詳細介紹</h3>
+      <img class="flyer-img" src="../assets/img/ultimate-pleasure-flyer.jpg" alt="極致愉悅 Ultimate Pleasure 產品完整介紹"/>
+    </div>
+
+    <div class="content-section">
+      <h3>💬 常見問題 Q&amp;A</h3>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">使用後會麻木嗎？<span class="arrow">▾</span></button>
+          <div class="faq-a">sPPT® 激光精粹採選擇性調節，不會造成完全麻木感。正確劑量下您仍能感受完整快感，只是射精閾值提高，讓您自然延時。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">多久前使用？效果持續多久？<span class="arrow">▾</span></button>
+          <div class="faq-a">建議房事前 10-15 分鐘使用，效果通常持續 30-60 分鐘，依個人體質有所不同。初次建議先少量測試。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">有沒有副作用？<span class="arrow">▾</span></button>
+          <div class="faq-a">本品無西藥成分、無激素，以草本植萃配方為主，安全性高。少數人對個別成分可能過敏，建議先小面積測試。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">包裝是否隱密？<span class="arrow">▾</span></button>
+          <div class="faq-a">所有商品均以普通紙箱隱密包裝，外部不含任何商品相關標示，保護您的隱私。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">可以搭配犀利士一起使用嗎？<span class="arrow">▾</span></button>
+          <div class="faq-a">可以！犀利士解決勃起問題，極致愉悅延緩噴劑解決早洩問題，兩者機制不同、互不影響，可以同時使用打造完整的表現提升方案。</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RELATED PRODUCTS -->
+  <div class="related-section">
+    <h3>🌸 相關商品推薦</h3>
+    <div class="related-grid">
+      <a href="extra-super-tadarise.html" class="prod-card">
+        <img src="https://cialispros.com/wp-content/uploads/product/d0e3ba1cbc9881cc3e0035a47cbd5cab.png" alt="超級犀利士雙效" loading="lazy"/>
+        <span class="card-name">超級犀利士希愛力雙效</span>
+        <span class="card-price">NT$1,980</span>
+      </a>
+      <a href="cialis-4.html" class="prod-card">
+        <img src="https://cialispros.com/wp-content/uploads/product/fa048a0e587757a3c1dc26f4e5ae9515.jpg" alt="犀利士 4粒" loading="lazy"/>
+        <span class="card-name">犀利士 Cialis 4粒盒裝</span>
+        <span class="card-price">NT$1,480</span>
+      </a>
+      <a href="tadarise-5.html" class="prod-card">
+        <img src="https://cialispros.com/wp-content/uploads/product/5289f4fe1420134bd2a271f9f11b8eff.jpg" alt="每日錠" loading="lazy"/>
+        <span class="card-name">犀利士 Tadarise-5 每日錠</span>
+        <span class="card-price">NT$1,180</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    © 2026 桃花島 · 保護您的隱私是我們的使命 · LINE: @taohuadao
+  </footer>
+
+  <!-- RONG CHAT WIDGET -->
+  <button id="chat-fab" aria-label="開啟客服蓉兒" aria-expanded="false">🌸</button>
+  <div id="chat-win" role="dialog" aria-label="蓉兒客服視窗">
+    <div class="chat-header">
+      <div class="chat-avatar">🌸</div>
+      <div class="chat-header-info">
+        <div class="name">蓉兒</div>
+        <div class="status">線上中</div>
+      </div>
+      <button id="chat-close" aria-label="關閉">✕</button>
+    </div>
+    <div id="chat-messages">
+      <div class="msg msg-rong">
+        <div class="msg-sender">蓉兒</div>
+        <div class="msg-bubble">蓉兒在這裡～有什麼要問的嗎？😏<br/>別害羞，蓉兒什麼都懂的！</div>
+      </div>
+    </div>
+    <div class="chat-quick">
+      <button class="quick-btn" data-q="怎麼訂購">怎麼訂購？</button>
+      <button class="quick-btn" data-q="幾天到貨">幾天到貨？</button>
+      <button class="quick-btn" data-q="安全嗎">安全嗎？</button>
+      <button class="quick-btn" data-q="包裝隱密嗎">包裝隱密？</button>
+    </div>
+    <div class="chat-input-row">
+      <input type="text" id="chat-input" placeholder="輸入問題…" autocomplete="off"/>
+      <button id="chat-send" aria-label="送出">➤</button>
+    </div>
+  </div>
+  <script src="../assets/chat.js"></script>
+  <script>
+    // FAQ accordion
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+  </script>
+</body>
+</html>
